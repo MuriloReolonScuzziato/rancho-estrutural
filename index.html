@@ -155,8 +155,8 @@ button.ver-planta { font: 500 12px var(--font-texto); color: var(--curva); backg
     <button type="button" id="c21" data-cena="21" aria-pressed="false">Térreo eletrodutos</button>
     <button type="button" id="c22" data-cena="22" aria-pressed="false">QD1 eletrodutos</button>
     <button type="button" id="c23" data-cena="23" aria-pressed="false">QDS/QD2/QD3 eletrodutos</button>
-    <button type="button" id="c24" data-cena="24" aria-pressed="false">Furações</button>
-    <button type="button" id="c25" data-cena="25" aria-pressed="false">Relatório de furação</button>
+    <button type="button" id="c24" data-cena="24" aria-pressed="false">Elétrica</button>
+    <button type="button" id="c25" data-cena="25" aria-pressed="false">Furações elétrica</button>
     <button type="button" id="c26" data-cena="26" aria-pressed="false">Hidrossanitário</button>
     <button type="button" id="c27" data-cena="27" aria-pressed="false">Furações hidro</button>
     <button type="button" id="c10" data-cena="10" aria-pressed="false">Deck</button>
@@ -391,7 +391,7 @@ if (textos[18]) {
   const FUt = D.estrutura.furacao, nF = FUt.furos.length;
   const nQ = (FUt.por_quadro || []).map((q) => q.quadro).join(", ");
   textos[24] = {
-    titulo: "Furações — eletrodutos de todos os níveis",
+    titulo: "Elétrica — eletrodutos de todos os níveis",
     html: `<p>Para o engenheiro estrutural: todos os eletrodutos do projeto elétrico, de todos os níveis e quadros (${nQ}, entrada e ligações entre quadros), juntos, e os <b>${nF} furos</b> do relatório de furação (F01–F${String(nF).padStart(2, "0")}, mesma numeração do 14_Furacao_Vigas.csv e do DWG de furações). Vigas e pilares translúcidos para os furos aparecerem dentro delas; cor do furo = situação no relatório (verde atende, vermelho verificar com o estrutural, azul saída no topo; dourado = curva embutida na viga, vinda pela laje). Cor do eletroduto = onde passa: laranja laje, roxo parede, amarelo alimentadores, verde-água telecom. Escolha uma forma para ver só as vigas dela; os botões F… levam a câmera até o furo.</p>` +
       (() => { const h = textos[18].html, i0 = h.indexOf('<div class="rotulo">Eletrodutos</div>'), i1 = h.indexOf('<div class="rotulo">Furos por viga</div>');
                const leg = `<div class="rotulo">Eletrodutos (cor = onde passa)</div>` + linhas(["alim", "teto", "parede", "telecom", "enterrado", "terra"].map((k) => [`<i class="cor-est" style="background:${CAT_COR[k]}"></i>${CAT_NOME[k]}`, ""]));
