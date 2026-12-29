@@ -1267,7 +1267,7 @@ const abas = {
   // usuário 2026-12-16: o relatório de furação (05_PDF/FURACAO_VIGAS.pdf, do elétrico) numa aba da página resumo; o PDF vai
   // como arquivo ao lado da página (relatorio_furacoes.pdf) — no iPhone o botão abre no leitor de PDF do Safari
   25: () => { const R = D.relatorio || {};
-    return `<div class="relatorio"><p><strong>Relatório de furação das vigas</strong> — ${R.furos || ""} furos (F01–F${String(R.furos || 0).padStart(2, "0")}), ${R.paginas || "?"} páginas, gerado em ${R.data || "?"}. Mesma numeração da aba Furações, do 14_Furacao_Vigas.csv e do DWG de furações.</p>
+    return `<div class="relatorio"><p><strong>Relatório de furação das vigas</strong> — ${R.furos || ""} furos (F01–F${String(R.furos || 0).padStart(2, "0")}), ${R.paginas || "?"} páginas, gerado em ${R.data || "?"}. Mesma numeração da aba Elétrica, do 14_Furacao_Vigas.csv e do DWG de furações.</p>
       <p><a class="ver-planta" href="${R.arquivo}" target="_blank" rel="noopener">abrir o relatório (PDF, ${R.mb || "?"} MB)</a> <a class="ver-planta" href="${R.arquivo}" download>baixar</a></p>
       <p class="nota">No celular, use “abrir o relatório”: o PDF abre no leitor do navegador, com zoom e todas as páginas.</p>
       <iframe class="pdf-rel" src="${R.arquivo}#view=FitH" title="Relatório de furação das vigas (PDF)"></iframe></div>`; },
